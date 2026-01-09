@@ -1,0 +1,69 @@
+{
+  "Version": "24.04",
+  "OEM": {
+    "Vendor": "innotek GmbH",
+    "Product": "VirtualBox",
+    "Family": "Virtual Machine"
+  },
+  "BIOS": {
+    "Vendor": "innotek GmbH",
+    "Version": "VirtualBox"
+  },
+  "Arch": "amd64",
+  "HwCap": "x86-64-v3",
+  "GPU": [
+    {
+      "Vendor": "15ad",
+      "Model": "0405"
+    }
+  ],
+  "RAM": 4,
+  "Disks": [
+    26.8
+  ],
+  "Partitions": [
+    25.6
+  ],
+  "Screens": [
+    {
+      "Size": "0mmx0mm",
+      "Resolution": "1280x800",
+      "Frequency": "59.81"
+    }
+  ],
+  "Autologin": true,
+  "LivePatch": false,
+  "Session": {
+    "DE": "ubuntu:GNOME",
+    "Name": "ubuntu",
+    "Type": "wayland"
+  },
+  "Language": "pl_PL",
+  "Timezone": "Europe/Warsaw",
+  "Install": {
+    "Type": "Flutter",
+    "OEM": false,
+    "Media": "Ubuntu 24.04.3 LTS",
+    "Stages": {
+      "2": "locale",
+      "12": "accessibility",
+      "13": "keyboard",
+      "14": "refresh",
+      "15": "tryOrInstall",
+      "17": "autoinstall",
+      "20": "sourceSelection",
+      "21": "codecsAndDrivers",
+      "25": "storage",
+      "26": "identity",
+      "40": "timezone",
+      "41": "confirm",
+      "42": "install",
+      "606": "done"
+    },
+    "Language": "pl",
+    "Minimal": true,
+    "RestrictedAddons": false,
+    "PartitionMethod": "use_device",
+    "UseActiveDirectory": false
+  }
+}

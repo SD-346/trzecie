@@ -1,0 +1,26 @@
+2025-11-21 10:21:15.768973 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#5f919(null) failed
+	GrpcError: gRPC Error (code: 13, codeName: INTERNAL, message: pool timed out while waiting for an open connection, details: [], rawResponse: null, trailers: {content-length: 0, date: Fri, 21 Nov 2025 09:21:15 GMT})
+2025-11-21 10:21:19.315729 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#23099(null) failed
+	GrpcError: gRPC Error (code: 13, codeName: INTERNAL, message: pool timed out while waiting for an open connection, details: [], rawResponse: null, trailers: {content-length: 0, date: Fri, 21 Nov 2025 09:21:18 GMT})
+2025-11-21 10:21:20.826271 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#28604(null) failed
+	GrpcError: gRPC Error (code: 13, codeName: INTERNAL, message: pool timed out while waiting for an open connection, details: [], rawResponse: null, trailers: {content-length: 0, date: Fri, 21 Nov 2025 09:21:19 GMT})
+2025-11-21 10:21:23.240710 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#92869(null) failed
+	GrpcError: gRPC Error (code: 13, codeName: INTERNAL, message: pool timed out while waiting for an open connection, details: [], rawResponse: null, trailers: {content-length: 0, date: Fri, 21 Nov 2025 09:21:23 GMT})
+2025-11-21 10:21:24.258953 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#13bad(null) failed
+	GrpcError: gRPC Error (code: 13, codeName: INTERNAL, message: pool timed out while waiting for an open connection, details: [], rawResponse: null, trailers: {content-length: 0, date: Fri, 21 Nov 2025 09:21:24 GMT})
+2025-11-21 10:21:24.539902 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#2499b(null) failed
+	GrpcError: gRPC Error (code: 13, codeName: INTERNAL, message: pool timed out while waiting for an open connection, details: [], rawResponse: null, trailers: {content-length: 0, date: Fri, 21 Nov 2025 09:21:24 GMT})
+2025-11-21 10:21:24.792534 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#d5b27(null) failed
+	GrpcError: gRPC Error (code: 13, codeName: INTERNAL, message: pool timed out while waiting for an open connection, details: [], rawResponse: null, trailers: {content-length: 0, date: Fri, 21 Nov 2025 09:21:24 GMT})
+2025-11-21 10:21:24.934781 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#d0b2d(null) failed
+	GrpcError: gRPC Error (code: 13, codeName: INTERNAL, message: pool timed out while waiting for an open connection, details: [], rawResponse: null, trailers: {content-length: 0, date: Fri, 21 Nov 2025 09:21:24 GMT})
+2025-11-21 10:23:08.633980 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#3c588(null) failed
+	GrpcError: gRPC Error (code: 13, codeName: INTERNAL, message: pool timed out while waiting for an open connection, details: [], rawResponse: null, trailers: {content-length: 0, date: Fri, 21 Nov 2025 09:21:34 GMT})
+2025-11-21 10:23:08.635692 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#25c4e(null) failed
+	GrpcError: gRPC Error (code: 13, codeName: INTERNAL, message: pool timed out while waiting for an open connection, details: [], rawResponse: null, trailers: {content-length: 0, date: Fri, 21 Nov 2025 09:21:34 GMT})
+2025-11-21 10:23:08.637211 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#cdc4d(null) failed
+	GrpcError: gRPC Error (code: 13, codeName: INTERNAL, message: pool timed out while waiting for an open connection, details: [], rawResponse: null, trailers: {content-length: 0, date: Fri, 21 Nov 2025 09:21:36 GMT})
+2025-11-21 10:23:08.638219 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#61e26(null) failed
+	GrpcError: gRPC Error (code: 13, codeName: INTERNAL, message: pool timed out while waiting for an open connection, details: [], rawResponse: null, trailers: {content-length: 0, date: Fri, 21 Nov 2025 09:21:36 GMT})
+2025-11-21 10:23:08.639274 ERROR error_observer: Provider ratingsModelProvider:RatingsModelProvider#d38c7(null) failed
+	GrpcError: gRPC Error (code: 13, codeName: INTERNAL, message: pool timed out while waiting for an open connection, details: [], rawResponse: null, trailers: {content-length: 0, date: Fri, 21 Nov 2025 09:21:36 GMT})

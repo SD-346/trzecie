@@ -1,0 +1,6 @@
+{"timestamp":4158905,"category":"bounce.tracking.protection","name":"purge_action","extra":{"require_stateful_bounces":"false","site_host":"pxf.io","bounce_time":"1763717158","is_dry_run":"true","glean_timestamp":"1763720832351","success":"true"}}
+{"timestamp":4158906,"category":"bounce.tracking.protection","name":"purge_action","extra":{"success":"true","site_host":"ojrq.net","bounce_time":"1763717158","require_stateful_bounces":"false","is_dry_run":"true","glean_timestamp":"1763720832351"}}
+{"timestamp":2064836,"category":"glean","name":"restarted","extra":{"glean_timestamp":"1764329758777","glean.startup.date":"2025-11-28T12:35+01:00"},"execution_counter":1}
+{"timestamp":2675960,"category":"glean","name":"restarted","extra":{"glean_timestamp":"1764330369901","glean.startup.date":"2025-11-28T12:46+01:00"},"execution_counter":2}
+{"timestamp":4026515,"category":"glean","name":"restarted","extra":{"glean_timestamp":"1764331720456","glean.startup.date":"2025-11-28T13:08+01:00"},"execution_counter":3}
+{"timestamp":373881,"category":"glean","name":"restarted","extra":{"glean.startup.date":"2025-12-05T10:24+01:00","glean_timestamp":"1764926679538"},"execution_counter":4}
